@@ -37,11 +37,3 @@ while not game_over:
         game_over = True
     else:
         print(f"****************************{lives}/6 LIVES LEFT****************************")
-
-
-
-
-
-
-
-
